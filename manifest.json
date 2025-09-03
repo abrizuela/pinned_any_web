@@ -6,7 +6,7 @@
     },
     "manifest_version": 2,
     "name": "Pinned Any Web",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "Go to the configured webpage pinned tab. If it doesn't exist, it's created.",
     "icons": {
         "48": "icons/pinned_any_web-48.png",
